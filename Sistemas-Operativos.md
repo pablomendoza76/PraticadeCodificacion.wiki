@@ -1,3 +1,5 @@
+
+***
 Sistemas Operativos
 
 Un sistema operativo es un conjunto de programas que permite manejar la memoria, disco, medios de almacenamiento de información y los diferentes periféricos o recursos de nuestra computadora, como son el teclado, el mouse, la impresora, la placa de red, entre otros.
@@ -14,5 +16,3 @@ Primer plano: los navegadores web, los editores de texto y los programas de dise
 
 Segundo plano: un programa que no requiere un usuario y normalmente no tiene una interfaz gráfica o "pantalla". Un ejemplo de este tipo de proceso es el antivirus.
 ![](https://www.areatecnologia.com/informatica/imagenes/so.jpg)
-
-
