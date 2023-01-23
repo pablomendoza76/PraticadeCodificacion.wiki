@@ -10,4 +10,6 @@ El software podemos decir que es la parte "invisible" de una computadora o siste
 
 ![Esta imagen representa de mejor manera la idea.](https://www.ceupe.com/images/easyblog_articles/3395/sistema-informtico.png)
 
+Si desea conocer sobre sistemas operativos haga clic aquí:[Sistemas Operativos](https://github.com/pablomendoza76/PraticadeCodificacion.wiki.git)
+
 
